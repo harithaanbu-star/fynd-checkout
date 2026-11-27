@@ -1,0 +1,14 @@
+{
+  "name": "fynd-checkout-tests",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Playwright browser-test suite for the QuickCart checkout page",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0"
+  }
+}
